@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* Tailwind v4 কাস্টম থিমিং */
+@theme {
+  --color-primary: #feab25;
+  --color-primary-content: #010d36;
+  --color-secondary: #00d2ff;
+  --color-base-100: #010d36;
+  --color-base-200: #021245;
+  --color-base-300: #051a5e;
+  --color-base-content: #ffffff;
+}
+
+/* DaisyUI v5 এর জন্য থিম ম্যাপিং */
+/* এখানে ভেরিয়েবলগুলো অবশ্যই 'oklch' বা সরাসরি কালার কোড হিসেবে দিতে হয় */
+@plugin "daisyui/theme" {
+  name: "cryptoTheme";
+  default: true;
+  prefers-dark: true;
+  color-scheme: "dark";
+
+  /* DaisyUI v5 এ সরাসরি কালারগুলোর জন্য এই নেমিং ব্যবহার করুন */
+  --primary: #feab25;
+  --primary-content: #010d36;
+  --secondary: #00d2ff;
+  --base-100: #010d36;
+  --base-200: #021245;
+  --base-300: #051a5e;
+  --base-content: #ffffff;
+}
+
